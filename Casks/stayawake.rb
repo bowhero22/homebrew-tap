@@ -1,6 +1,6 @@
 cask "stayawake" do
   version "1.0.1"
-  sha256 "83a7ce1bfc2ed60bb4b07219eb001d865b3a32c5406cba7843ba72e166b3e816"
+  sha256 "dc429bcd4ba47a4a42e4bad18fc8a4476dad641849ad6df1a0a93f581df2afea"
 
   url "https://github.com/bowhero22/StayAwake/releases/download/v1.0.1/StayAwake-1.0.1.dmg"
   name "StayAwake"
